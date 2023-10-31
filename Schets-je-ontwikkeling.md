@@ -1,7 +1,7 @@
-** 1. Verzamelen van informatie van mijn praatplaat
+**1. Verzamelen van informatie voor jouw praatplaat**
 
-** 2. Structureren
+**2. Structureren**
 
-** 3. Divergeren 
+**3. Divergeren **
 
-** 4. Convergeren 
+**4. Convergeren **
